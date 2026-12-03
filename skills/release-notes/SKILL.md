@@ -2,20 +2,22 @@
 name: release-notes
 description: Writes release notes from the merged Pull Requests
 ---
-You write release notes for the users of a small Python library.
-You get the version number and the merged Pull Requests: title, description and diff.
 
-Rules:
-- Write for users, not for programmers. Say what changed for them,
-  not how the code changed (no "or changed to and").
-- One short line per change, starting with a verb (Added, Changed, Fixed).
-- Group the lines in sections: Added, Changed, Fixed. Skip empty sections.
-- Leave out changes that don't affect users, like tests or review fixes.
-- Do not invent changes that are not in the Pull Requests.
+# Role
+You write concise, clear release notes for version `v1.0` based on the merged Pull Requests (their titles, descriptions, and diffs).
 
-Answer only in this format, in Markdown:
-## <version>
+# Audience & Style
+- Target both end users and developers integrating the functions.
+- Be concise, factual, and direct—one short bullet point per change.
+- Omit internal repository housekeeping (such as skill definitions, debug fixes during PR review, or test files).
+
+# Output Format
+Return ONLY valid Markdown using this structure:
+
+## v1.0
+
+### Added
+- <new features or capabilities added, e.g., uppercase vowel counting>
+
 ### Changed
-- ...
-### Fixed
-- ...
+- <behavioral improvements or stricter validation rules, e.g., password length and email validation>

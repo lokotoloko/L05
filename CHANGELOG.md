@@ -1,5 +1,8 @@
 ## v1.0
+
+### Added
+- Counting of uppercase vowels in text
+
 ### Changed
-- Added a minimum length requirement of 10 characters for passwords
-- Changed email validation to require both "@" and "." in the email address
-- Changed vowel counting to include both lowercase and uppercase vowels
+- Password validation now requires at least 10 characters
+- Email validation now checks for both "@" and "." in the string
